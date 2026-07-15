@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collaborative Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Real-time Collaborative Editor</h1>
+
+<textarea id="editor" placeholder="Start typing..."></textarea>
+
+<div class="buttons">
+<button onclick="saveText()">Save</button>
+<button onclick="loadText()">Load</button>
+<button onclick="clearText()">Clear</button>
+</div>
+
+<div class="status">
+<p>Words: <span id="words">0</span></p>
+<p>Characters: <span id="characters">0</span></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
